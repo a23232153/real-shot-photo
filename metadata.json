@@ -1,0 +1,6 @@
+{
+  "name": "Candid Studio — 商品圖轉自然生活實拍照",
+  "description": "專為商品圖轉自然生活實拍照設計的 AI 拍攝工作台，內建熱門生活風格預設與動態場景變數模組，鎖定商品細節並由 Nano Banana 3 生成真實感日常實拍照。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
